@@ -2,9 +2,8 @@
 import { useEffect, useState } from "react";
 import Predictions from "./Predictions";
 
-const API = "http://localhost:8000";
-const WS = "ws://localhost:8000/ws?matchId=demo&since=";
-
+const API = "https://krikbuzz-live-n6z1.onrender.com";
+const WS = "wss://krikbuzz-live-n6z1.onrender.com/ws?matchId=demo&since=";
 function App() {
   const [match, setMatch] = useState(null);
   const [balls, setBalls] = useState([]);
