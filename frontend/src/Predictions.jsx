@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 
-const API = "http://localhost:8000";
+const API = "https://krikbuzz-live-n6z1.onrender.com";
 
 function Predictions({ match }) {
   const [selected, setSelected] = useState("");
